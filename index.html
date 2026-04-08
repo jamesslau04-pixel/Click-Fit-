@@ -3,36 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Click Fit - Premium Personal Trainer</title>
+    <title>Premium Personal Trainer</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="hero">
-        <h1>Welcome to Click Fit</h1>
-        <p>Your premium personal training experience</p>
+        <h1>Welcome to Your Future Fitness Journey</h1>
+        <p>Your premium personal trainer.</p>
+        <a href="#booking" class="btn">Book Now</a>
     </header>
+
     <section class="services">
         <h2>Our Services</h2>
-        <!-- Services Listing -->
+        <ul>
+            <li>Personal Training</li>
+            <li>Nutrition Coaching</li>
+            <li>Group Classes</li>
+            <li>Virtual Training</li>
+        </ul>
     </section>
+
     <section class="pricing">
         <h2>Pricing Packages</h2>
-        <!-- Premium Pricing Packages -->
+        <div class="package">
+            <h3>Basic Package</h3>
+            <p>$99/month</p>
+            <p>Includes 4 personal training sessions.</p>
+        </div>
+        <div class="package">
+            <h3>Standard Package</h3>
+            <p>$199/month</p>
+            <p>Includes 8 personal training sessions + nutrition plans.</p>
+        </div>
+        <div class="package">
+            <h3>Premium Package</h3>
+            <p>$299/month</p>
+            <p>Includes unlimited training sessions + nutrition plans.</p>
+        </div>
     </section>
+
     <section class="nutrition">
         <h2>Nutrition Plans</h2>
-        <!-- Nutrition Information -->
+        <p>Customized meal plans to meet your goals.</p>
     </section>
+
     <section class="testimonials">
-        <h2>Testimonials</h2>
-        <!-- User Testimonials -->
+        <h2>What Our Clients Say</h2>
+        <blockquote>
+            <p>"This has changed my life!" - Client A</p>
+            <p>"I've never felt better!" - Client B</p>
+        </blockquote>
     </section>
-    <section class="booking">
+
+    <section class="booking" id="booking">
         <h2>Book a Session</h2>
-        <!-- Booking Functionality -->
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <input type="submit" value="Submit">
+        </form>
     </section>
+
     <footer>
-        <p>&copy; 2026 Click Fit</p>
+        <p>&copy; 2026 Premium Personal Trainer. All Rights Reserved.</p>
     </footer>
 </body>
 </html>
